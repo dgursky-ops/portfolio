@@ -3,81 +3,111 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Danylo Hurskyi · Ads, reels and websites built with AI</title>
-<meta name="description" content="Danylo Hurskyi makes ads, reels and websites built with AI for clients across Europe: Poland, Iceland and Ukraine. Advertising technician student in Warsaw.">
+<title>Danylo Hurskyi · Ads, reels and websites</title>
+<meta name="description" content="Danylo Hurskyi makes ads, reels and websites for clients in Poland, Iceland and Ukraine, and uses AI to do the work of a small team.">
 <meta name="theme-color" content="#ffffff">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=20">
-<script>document.documentElement.classList.add('js');if(/[?&]motion/.test(location.search))document.documentElement.classList.add('motion')</script>
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Danylo Hurskyi · Ads, reels and websites">
+<meta property="og:description" content="Ads, reels and websites for clients in Poland, Iceland and Ukraine.">
+<meta property="og:url" content="https://dgursky-ops.github.io/portfolio/">
+<meta property="og:image" content="https://dgursky-ops.github.io/portfolio/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=31">
+<script>document.documentElement.classList.add('anim');addEventListener('load',()=>window.flying||document.documentElement.classList.remove('anim'))</script>  <!-- if app.js fails, the plain grid shows instead -->
 </head>
 <body>
 
 <header class="bar">
-  <a class="wordmark" href="#top">Hurskyi<span>.</span></a>
-  <nav>
-    <a href="#work" data-go="work">Work</a>
-    <a href="#about">About</a>
+  <a class="wordmark" href="#top" data-go="top">Hurskyi<span>.</span></a>
+  <nav aria-label="Main">
+    <a href="#top" data-go="top">Work</a>
+    <a href="#about" data-go="about">About</a>
+    <button class="view" type="button" hidden>Grid view</button>
     <a class="btn" href="mailto:" data-email hidden>Email me</a>
   </nav>
 </header>
 
 <main id="top">
-  <section class="flight" id="work" aria-labelledby="name">
-    <div class="flight__stage">
+  <section class="flight" aria-labelledby="name">
+    <div class="stage">
       <div class="intro">
         <h1 id="name">Danylo Hurskyi</h1>
-        <p>Ads, reels and websites built with AI. Keep scrolling.</p>
+        <p>I make ads, reels and websites, and use AI to do the work of a small team.</p>
+        <p class="cue">Scroll to fly through my work<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14m-6-6 6 6 6-6"/></svg></p>
       </div>
+
       <ol class="fly">
-        <li data-g="vnzh" data-w="fact"><div class="fact fact--blue"><b>10 posters</b><span>for a service that helps Ukrainians stay in the EU legally</span></div></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v3.webp" alt="Poster: your residence permit is running out? Stay in the EU legally"></button><p>Residence-permit ads: one worry per poster, one look for the whole series</p></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v1.webp" alt="Poster: a new residence permit without the stress"></button></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v4.webp" alt="Poster: problems renewing your residence permit? A free consultation"></button></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v2.webp" alt="Poster: three steps to a new status"></button></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v8.webp" alt="Poster: don't wait for a refusal, act now"></button></li>
-        <li data-g="vnzh" data-w="poster"><button type="button"><img src="assets/vnzh/v6.webp" alt="Poster: for Ukrainians in Europe"></button></li>
-        <li data-g="norraen" data-w="ad"><button type="button"><img src="assets/norraen/ad-a1.webp" alt="Norræn Meta ad: one email, a tailored menu"></button><p>Norræn Artisan Catering, Reykjavík: brand, posts, Meta ads and website</p></li>
-        <li data-g="norraen" data-w="fact"><div class="fact fact--soft"><b>13,310</b><span>people reached by the ads, on a budget of ISK 19,838</span></div></li>
-        <li data-g="norraen" data-w="ad"><button type="button"><img src="assets/norraen/day1-01.webp" alt="Norræn post: Nordic bites, carefully made"></button></li>
-        <li data-g="norraen" data-w="site"><button type="button"><img src="assets/sites/norraen.catering.webp" alt="norraen.catering on a phone"></button></li>
-        <li data-g="norraen" data-w="fact"><div class="fact fact--blue"><b>7:00–19:00</b><span>the only hours the ads ran: weekdays, when office managers book catering</span></div></li>
-        <li data-g="norraen" data-w="ad"><button type="button"><img src="assets/norraen/ad-a2.webp" alt="Norræn Meta ad: catering your team will remember"></button></li>
-        <li data-g="norraen" data-w="fact"><div class="fact fact--blue"><b>4</b><span>companies got in touch after the ads</span></div></li>
-        <li data-g="polishkurs" data-w="reel"><button type="button"><video src="assets/poly/reel49.mp4" poster="assets/poly/reel49.webp" muted loop playsinline preload="metadata" aria-label="Polishkurs reel"></video></button><p>Polishkurs: reels about Polish language exams for YouTube and Instagram</p></li>
-        <li data-g="polishkurs" data-w="fact"><div class="fact fact--soft"><b>50+</b><span>reels, each one cut, voice-cleaned, colour-graded and captioned</span></div></li>
-        <li data-g="polishkurs" data-w="site"><button type="button"><img src="assets/sites/polishkurs.com.webp" alt="polishkurs.com on a phone"></button></li>
-        <li data-g="polishkurs" data-w="reel"><button type="button"><video src="assets/poly/reel48.mp4" poster="assets/poly/reel48.webp" muted loop playsinline preload="metadata" aria-label="Polishkurs reel"></video></button></li>
-        <li data-g="polishkurs" data-w="fact"><div class="fact fact--blue"><b>3 websites</b><span>designed and directed by me, built with AI agents</span></div></li>
-        <li data-g="polishkurs" data-w="reel"><button type="button"><video src="assets/poly/reel47.mp4" poster="assets/poly/reel47.webp" muted loop playsinline preload="metadata" aria-label="Polishkurs reel"></video></button></li>
-        <li data-g="polishkurs" data-w="fact"><div class="fact fact--soft"><b>PL · IS · UA</b><span>I work for clients in Poland, Iceland and Ukraine</span></div></li>
-        <li data-g="soup" data-w="ad"><button type="button"><img src="assets/soup/s14.webp" alt="Soup Station post: slow sip, cosy seat"></button><p>Soup Station, the café at the University of Iceland: 100+ posts and stories</p></li>
-        <li data-g="soup" data-w="ad"><button type="button"><img src="assets/soup/s40.webp" alt="Soup Station story: a rainy day checklist"></button></li>
-        <li data-g="soup" data-w="fact"><div class="fact fact--soft"><b>Class 3C</b><span>advertising technician student at a technikum in Warsaw</span></div></li>
-        <li data-g="soup" data-w="ad"><button type="button"><img src="assets/soup/s63.webp" alt="Soup Station story: 100% chance of soup"></button></li>
-        <li data-g="soup" data-w="fact"><div class="fact fact--blue"><b>220+</b><span>designs so far: posts, stories, ads, posters, banners and menus</span></div></li>
+        <li class="title" id="permits"><h2>Residence permits</h2><p>Ads for a service that helps Ukrainians stay in the EU legally</p></li>
+        <li style="--r:.75"><a href="assets/vnzh/v3.webp"><img src="assets/fly/v3.webp" width="760" height="1013" alt="Poster: is your residence permit running out? Stay in the EU legally"></a></li>
+        <li style="--r:.75"><a href="assets/vnzh/v1.webp"><img src="assets/fly/v1.webp" width="760" height="1013" alt="Poster: a new residence permit without the stress"></a></li>
+        <li class="fact blue"><div><b>10 posters</b><span>one worry on each, one look for the whole series</span></div></li>
+        <li style="--r:.75"><a href="assets/vnzh/v4.webp"><img src="assets/fly/v4.webp" width="760" height="1013" alt="Poster: problems renewing your residence permit? Free consultation"></a></li>
+        <li style="--r:.75"><a href="assets/vnzh/v2.webp"><img src="assets/fly/v2.webp" width="760" height="1013" alt="Poster: three steps to a new status"></a></li>
+        <li style="--r:.75"><a href="assets/vnzh/v8.webp"><img src="assets/fly/v8.webp" width="760" height="1013" alt="Poster: don’t wait for a refusal, act now"></a></li>
+        <li style="--r:.75"><a href="assets/vnzh/v6.webp"><img src="assets/fly/v6.webp" width="760" height="1013" alt="Poster: for Ukrainians in Europe"></a></li>
+
+        <li class="title" id="norraen"><h2>Norræn</h2><p>Brand, posts, Meta ads and website for a catering company in Reykjavík</p></li>
+        <li style="--r:.8"><a href="assets/norraen/ad-a1.webp"><img src="assets/fly/ad-a1.webp" width="760" height="950" alt="Meta ad for Norræn: one email, a tailored menu"></a></li>
+        <li class="fact"><div><b>13,310</b><span>people reached by the ads, for ISK 19,838 (about €145)</span></div></li>
+        <li style="--r:1"><a href="assets/norraen/day1-01.webp"><img src="assets/fly/day1-01.webp" width="760" height="760" alt="Instagram post for Norræn: Nordic bites, carefully made"></a></li>
+        <li style="--r:.462"><a href="assets/sites/norraen.catering.webp" data-link="https://norraen.catering"><img src="assets/sites/norraen.catering.webp" width="780" height="1688" alt="The Norræn website on a phone"></a></li>
+        <li class="fact blue"><div><b>7:00–19:00</b><span>weekdays only: the main ads ran in office hours, because offices were the customers</span></div></li>
+        <li style="--r:.8"><a href="assets/norraen/ad-a2.webp"><img src="assets/fly/ad-a2.webp" width="760" height="950" alt="Meta ad for Norræn: catering your team will remember"></a></li>
+        <li class="fact"><div><b>4</b><span>companies got in touch after the ads</span></div></li>
+
+        <li class="title" id="polishkurs"><h2>Polishkurs</h2><p>Reels about Polish language exams, and the website of the course</p></li>
+        <li style="--r:.5625"><a href="assets/fly/reel47-full.mp4"><video src="assets/fly/reel47.mp4" poster="assets/fly/reel47.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="Polishkurs reel: how to write a formal letter in the telc exam"></video></a></li>
+        <li class="fact blue"><div><b>50+ reels</b><span>cut, colour-graded and titled by me, with the voice cleaned up</span></div></li>
+        <li style="--r:.462"><a href="assets/sites/polishkurs.com.webp" data-link="https://polishkurs.com"><img src="assets/sites/polishkurs.com.webp" width="780" height="1688" alt="The Polishkurs website on a phone"></a></li>
+        <li style="--r:.5625"><a href="assets/fly/reel48-full.mp4"><video src="assets/fly/reel48.mp4" poster="assets/fly/reel48.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="Polishkurs reel: how to describe a picture in the speaking exam"></video></a></li>
+        <li style="--r:.5625"><a href="assets/fly/reel49-full.mp4"><video src="assets/fly/reel49.mp4" poster="assets/fly/reel49.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="Polishkurs reel: how to use the 20 minutes before the telc speaking exam"></video></a></li>
+
+        <li class="title" id="soup"><h2>Soup Station</h2><p>Posts, stories and menus for a café at the University of Iceland</p></li>
+        <li style="--r:.8"><a href="assets/soup/s14.webp"><img src="assets/fly/s14.webp" width="760" height="950" alt="Post for Soup Station: slow sip, cosy seat"></a></li>
+        <li style="--r:.5625"><a href="assets/soup/s40.webp"><img src="assets/fly/s40.webp" width="760" height="1351" alt="Story for Soup Station: a rainy day checklist"></a></li>
+        <li class="fact"><div><b>100+</b><span>posts and stories so far</span></div></li>
+        <li style="--r:.5625"><a href="assets/soup/s63.webp"><img src="assets/fly/s63.webp" width="760" height="1351" alt="Story for Soup Station: 100% chance of soup"></a></li>
+
+        <li class="break" role="presentation"></li>
+        <li class="fact blue" data-gap><div><b>3 websites</b><span>designed and directed by me, built with AI agents</span></div></li>
+        <li class="fact"><div><b>3 countries</b><span>my clients are in Poland, Iceland and Ukraine</span></div></li>
+        <li class="fact blue"><div><b>Class 3C</b><span>I’m still at school: a technikum in Warsaw, where I’m training as an advertising technician</span></div></li>
       </ol>
+
+      <nav class="stops" aria-label="Projects">
+        <a href="#permits">Permits</a><a href="#norraen">Norræn</a><a href="#polishkurs">Polishkurs</a><a href="#soup">Soup Station</a>
+      </nav>
     </div>
   </section>
 
   <section class="about" id="about" aria-labelledby="about-title">
-    <h2 id="about-title">Hi, I'm Danylo.</h2>
-    <p class="about__lead">I make ads, reels and websites for clients across Europe, in Poland, Iceland and Ukraine, and I use AI to build what used to need a whole team.</p>
+    <h2 id="about-title">Hi, I’m Danylo.</h2>
+    <p class="lead">I make ads, reels and websites for clients in Poland, Iceland and Ukraine. I design and direct the work myself, and AI helps me build what used to need a whole team.</p>
 
-    <dl class="nums nums--hero">
-      <div><dt>designs made: posts, stories, ads, posters, banners and menus</dt><dd>220+</dd></div>
-    </dl>
-    <p class="nums__split">Roughly 105 for Soup Station, 50 for Norræn, 35 for BreathingWay, 15 for Polishkurs, 10 in the residence-permit series and 10 more for other clients.</p>
+    <section class="made" aria-labelledby="made-title">
+      <h3 id="made-title"><b>220+</b> designs so far: posts, stories, ads, posters, banners and menus</h3>
+      <ul>
+        <li style="--n:105"><span>Soup Station</span><b>105</b></li>
+        <li style="--n:50"><span>Norræn</span><b>50</b></li>
+        <li style="--n:35"><span>BreathingWay</span><b>35</b></li>
+        <li style="--n:15"><span>Polishkurs</span><b>15</b></li>
+        <li style="--n:10"><span>Residence permits</span><b>10</b></li>
+        <li style="--n:10"><span>Other clients</span><b>10</b></li>
+      </ul>
+      <p>Rounded numbers, reels not included.</p>
+    </section>
 
     <dl class="nums">
-      <div><dt>social posts and stories published for Soup Station and Norræn</dt><dd>145+</dd></div>
+      <div><dt>posts and stories published for Soup Station and Norræn</dt><dd>145+</dd></div>
+      <div><dt>reels edited for Polishkurs</dt><dd>50+</dd></div>
+      <div><dt>websites, designed and directed by me and built with AI agents, in 5 languages</dt><dd>3</dd></div>
       <div><dt>people reached by my Meta ads for Norræn</dt><dd>13,310</dd></div>
-      <div><dt>site visits from those ads</dt><dd>312</dd></div>
-      <div><dt>companies got in touch from the ads</dt><dd>4</dd></div>
-      <div><dt>reels edited and published for Polishkurs</dt><dd>50+</dd></div>
-      <div><dt>websites, designed by me and built with AI</dt><dd>3</dd></div>
-      <div><dt>languages across those websites</dt><dd>5</dd></div>
-      <div><dt>brands I have made work for</dt><dd>5</dd></div>
+      <div><dt>visits to the Norræn website from those ads</dt><dd>312</dd></div>
+      <div><dt>companies got in touch after the ads</dt><dd>4</dd></div>
     </dl>
 
     <div class="cols">
@@ -90,26 +120,33 @@
       </section>
       <section aria-labelledby="school-title">
         <h3 id="school-title">School and languages</h3>
-        <p>Technikum, advertising technician (technik reklamy), class 3C, 2024 to 2029.</p>
-        <p>English C1, fluent. I work with clients in English, Polish and Ukrainian.</p>
+        <p>I’m in class 3C at a technikum in Warsaw, training as an advertising technician (technik reklamy), 2024 to 2029.</p>
+        <p>I work with clients in English (C1), Polish and Ukrainian.</p>
+      </section>
+      <section aria-labelledby="live-title">
+        <h3 id="live-title">Websites you can visit</h3>
+        <p><a href="https://norraen.catering" target="_blank" rel="noopener">norraen.catering</a></p>
+        <p><a href="https://polishkurs.com" target="_blank" rel="noopener">polishkurs.com</a></p>
       </section>
     </div>
-
-    <p class="about__ai">Every website here was designed and directed by me and built with AI agents.</p>
     <a class="btn btn--big" href="mailto:" data-email hidden>Email me</a>
   </section>
-
-  <footer class="foot"><p>Danylo Hurskyi</p><span>Warsaw · 2026</span></footer>
 </main>
 
+<footer class="foot"><p>Danylo Hurskyi</p><div><a href="#top" data-go="top">Back to start</a><span>Warsaw, 2026</span></div></footer>
+
+<button class="to-start" type="button" data-go="top" aria-label="Back to start"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg><span>Back to start</span></button>
+
 <dialog class="lb" aria-label="Work, enlarged">
-  <button class="lb__close" type="button" aria-label="Close">Close</button>
   <div class="lb__media"></div>
-  <p class="lb__cap"></p>
-  <button class="lb__prev" type="button" aria-label="Previous">‹</button>
-  <button class="lb__next" type="button" aria-label="Next">›</button>
+  <div class="lb__foot">
+    <button class="lb__prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+    <p class="lb__cap" aria-live="polite"></p>
+    <button class="lb__next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+  </div>
+  <button class="lb__close" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
 </dialog>
 
-<script src="js/app.js?v=20"></script>
+<script src="js/app.js?v=31"></script>
 </body>
 </html>
