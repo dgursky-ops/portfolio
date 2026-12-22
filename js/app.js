@@ -1,12 +1,9 @@
 (() => {
   'use strict';
-  const EMAIL = ''; // shortcut: the Email buttons stay hidden until this is filled in
   const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const root = document.documentElement, calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const flying = () => root.classList.contains('anim');
   const clamp = v => Math.min(1, Math.max(0, v));
-
-  if (EMAIL) $$('[data-email]').forEach(a => { a.href = 'mailto:' + EMAIL; a.hidden = false; });
 
   /* ---------- the flight: scrolling moves a camera past all the work ---------- */
   const flight = $('.flight'), stage = $('.stage'), intro = $('.intro'), bar = $('.bar'), toStart = $('.to-start'), foot = $('.foot'), stops = $$('.stops a');
@@ -103,7 +100,7 @@
   const view = $('.view');
   view.hidden = false;
   view.addEventListener('click', () => {
-    view.textContent = root.classList.toggle('anim') ? 'Grid view' : 'Fly view';
+    view.firstChild.data = root.classList.toggle('anim') ? 'Grid' : 'Fly';
     items.forEach(o => { o.shown = false; o.el.classList.remove('near', 'live'); o.el.style.opacity = o.el.style.transform = ''; if (o.video) o.video.pause(); });
     intro.style.opacity = intro.style.transform = '';
     scrollTo({ top: 0, behavior: 'instant' }); measure(); settle();
